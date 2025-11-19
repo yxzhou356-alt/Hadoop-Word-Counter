@@ -112,7 +112,3 @@ public class WordCount {
       System.exit(job.waitForCompletion(true) ? 0 : 1);
    }
 }
-
-// javac -cp $(hadoop classpath) WordCount.java
-// jar cfe WordCount.jar WordCount *.class
-// hadoop jar WordCount.jar in/norm_data/fulldata /home/runner/workspace/Output

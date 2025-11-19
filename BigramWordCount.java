@@ -132,8 +132,10 @@ public class BigramWordCount {
 
       System.exit(job.waitForCompletion(true) ? 0 : 1);
    }
-}
+}// WordCount
 
 // javac -cp $(hadoop classpath) BigramWordCount.java
 // jar cfe BigramWordCount.jar BigramWordCount *.class
+// hadoop jar BigramWordCount.jar BigramWordCount in/norm_data/devdata /home/runner/workspace/bigramOutput
+
 // hadoop jar BigramWordCount.jar in/norm_data/devdata /home/runner/workspace/bigramOutput
